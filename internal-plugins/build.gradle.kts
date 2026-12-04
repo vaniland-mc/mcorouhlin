@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "1.8.22"
+    kotlin("jvm") version "2.5.0"
 
     `java-gradle-plugin`
     `kotlin-dsl`
